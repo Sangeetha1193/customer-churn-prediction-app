@@ -93,45 +93,6 @@ This application provides a proactive approach to churn prediction by:
 - 4GB+ RAM available
 - Port 8501 available
 
-### 1. Clone the Repository
-```bash
-git clone <repository-url>
-cd customer-churn-prediction
-```
-
-### 2. Run with Docker Compose
-```bash
-docker-compose up --build
-```
-
-### 3. Access the Application
-Open your browser and navigate to: `http://localhost:8501`
-
-## 📦 Installation
-
-### Option 1: Docker (Recommended)
-```bash
-# Build and run with Docker Compose
-docker-compose up --build
-
-# Or build and run manually
-docker build -t churn-prediction .
-docker run -p 8501:8501 churn-prediction
-```
-
-### Option 2: Local Installation
-```bash
-# Create virtual environment
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the application
-streamlit run app.py
-```
-
 ## 📖 Usage
 
 ### Dashboard
@@ -222,12 +183,6 @@ The main dashboard provides:
 
 ## 🔧 Configuration
 
-### Environment Variables
-```bash
-STREAMLIT_SERVER_PORT=8501
-STREAMLIT_SERVER_ADDRESS=0.0.0.0
-```
-
 ### Model Configuration
 - **Threshold**: Default 0.5 (configurable in UI)
 - **Features**: 20+ engineered features
@@ -239,15 +194,6 @@ STREAMLIT_SERVER_ADDRESS=0.0.0.0
 - **Application**: `http://localhost:8501/_stcore/health`
 - **Docker**: Built-in health check every 30s
 
-### Logs
-```bash
-# View application logs
-docker-compose logs -f churn-prediction-app
-
-# View specific service logs
-docker logs churn-prediction-app
-```
-
 ## 🚀 Deployment
 
 ### Production Deployment
@@ -256,20 +202,6 @@ docker logs churn-prediction-app
 3. **Configure reverse proxy** (nginx/traefik)
 4. **Set up SSL certificates**
 5. **Deploy to cloud platform**
-
-### Cloud Platforms
-- **AWS**: ECS, EKS, or EC2
-- **Google Cloud**: Cloud Run, GKE
-- **Azure**: Container Instances, AKS
-- **Heroku**: Container deployment
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ## 📝 License
 
@@ -282,14 +214,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Streamlit**: Web application framework
 - **scikit-learn**: Machine learning library
 
-## 📞 Support
-
-For support and questions:
-- Create an issue in the repository
-- Contact the development team
-- Check the documentation
-
----
-
-**Built with ❤️ for better customer retention**
 
