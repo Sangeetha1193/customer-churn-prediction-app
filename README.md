@@ -8,11 +8,9 @@ A comprehensive, containerized web application for predicting customer churn in 
 - [Features](#features)
 - [Technology Stack](#technology-stack)
 - [Quick Start](#quick-start)
-- [Installation](#installation)
 - [Usage](#usage)
 - [API Documentation](#api-documentation)
 - [Model Performance](#model-performance)
-- [Screenshots](#screenshots)
 - [Architecture](#architecture)
 - [Contributing](#contributing)
 - [License](#license)
@@ -199,6 +197,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **SHAP**: Model interpretability framework
 - **Streamlit**: Web application framework
 - **scikit-learn**: Machine learning library
+
 
 
 
