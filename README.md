@@ -2,19 +2,6 @@
 
 A comprehensive, containerized web application for predicting customer churn in subscription services using advanced machine learning techniques and explainable AI.
 
-## 📋 Table of Contents
-
-- [Business Use Case](#business-use-case)
-- [Features](#features)
-- [Technology Stack](#technology-stack)
-- [Quick Start](#quick-start)
-- [Usage](#usage)
-- [API Documentation](#api-documentation)
-- [Model Performance](#model-performance)
-- [Architecture](#architecture)
-- [Contributing](#contributing)
-- [License](#license)
-
 ## 🎯 Business Use Case
 
 ### Problem Statement
@@ -197,6 +184,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **SHAP**: Model interpretability framework
 - **Streamlit**: Web application framework
 - **scikit-learn**: Machine learning library
+
 
 
 
