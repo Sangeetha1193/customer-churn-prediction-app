@@ -144,20 +144,6 @@ The main dashboard provides:
 - **Customer Segments**: New, Long-term, High-value
 - **Service Count**: Number of subscribed services
 
-## 📸 Screenshots
-
-### Dashboard Overview
-![Dashboard](https://via.placeholder.com/800x400/1f77b4/ffffff?text=Dashboard+Overview)
-
-### Single Prediction Interface
-![Single Prediction](https://via.placeholder.com/800x400/ff7f0e/ffffff?text=Single+Prediction)
-
-### Batch Prediction Results
-![Batch Prediction](https://via.placeholder.com/800x400/2ca02c/ffffff?text=Batch+Prediction)
-
-### SHAP Explanations
-![SHAP Explanations](https://via.placeholder.com/800x400/d62728/ffffff?text=SHAP+Explanations)
-
 ## 🏗 Architecture
 
 ```
@@ -213,5 +199,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **SHAP**: Model interpretability framework
 - **Streamlit**: Web application framework
 - **scikit-learn**: Machine learning library
+
 
 
